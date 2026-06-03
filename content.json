@@ -1,0 +1,15 @@
+{
+  "name": "홍길동",
+  "roles": ["작가", "강연자", "교육컨설턴트"],
+  "tagline": "교육으로 세상을 바꾸는 이야기를 씁니다.",
+  "bio": "교육 현장에서 20년, 3권의 책과 100회 이상의 강연으로 사람들과 만나왔습니다.",
+  "books": [
+    { "title": "책 제목 1", "desc": "부제 또는 소개 한 줄", "year": "2024", "imageUrl": "" },
+    { "title": "책 제목 2", "desc": "부제 또는 소개 한 줄", "year": "2022", "imageUrl": "" }
+  ],
+  "talks": [
+    { "title": "강연 주제 1", "venue": "○○ 포럼", "date": "2025" },
+    { "title": "강연 주제 2", "venue": "○○ 컨퍼런스", "date": "2024" }
+  ],
+  "contact": { "email": "your@email.com", "instagram": "", "youtube": "", "blog": "" }
+}
